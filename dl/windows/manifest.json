@@ -1,0 +1,45 @@
+{
+ "version": "0.1.5",
+ "date": "2026-12-03",
+ "time": "2026-12-02T22:43:00+00:00",
+ "code": "bd59c42",
+ "base_code": "498a81f",
+ "platform": "windows",
+ "notes": [
+  "右クリック長押しでエイム(肩ごしに寄る・まん中の点・Q が点の方へ上下も飛ぶ)"
+ ],
+ "files": [
+  {
+   "path": "Game3D.exe",
+   "size": 109228032,
+   "sha256": "e40a9f0b05f24f408034184e020bee5da4f3e2885c2e1a0297c62ffa12286d85",
+   "parts": [
+    "f/e40a9f0b05f24f408034184e.0",
+    "f/e40a9f0b05f24f408034184e.1",
+    "f/e40a9f0b05f24f408034184e.2"
+   ]
+  },
+  {
+   "path": "Game3D.pck",
+   "size": 71274888,
+   "sha256": "f3cc120d51c066627e128e393d5d18d004eafbf95ba1bc07b48bbe12a6edd51b",
+   "parts": [
+    "f/f3cc120d51c066627e128e39.0",
+    "f/f3cc120d51c066627e128e39.1"
+   ]
+  },
+  {
+   "path": "_update/patch.pck",
+   "size": 2264360,
+   "sha256": "07a976cefbd2f5356915d114a7480922efb94ede086c7ae2fd80aa4cf1531e5e",
+   "parts": [
+    "f/07a976cefbd2f5356915d114.0"
+   ]
+  }
+ ],
+ "setup": {
+  "file": "dl/windows/Game3D.zip",
+  "size": 45310494,
+  "exe": "e40a9f0b05f24f408034184e020bee5da4f3e2885c2e1a0297c62ffa12286d85"
+ }
+}
