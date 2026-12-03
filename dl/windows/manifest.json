@@ -1,13 +1,12 @@
 {
- "version": "0.1.17",
+ "version": "0.1.18",
  "date": "2026-12-04",
- "time": "2026-12-03T15:30:10+00:00",
- "code": "6454c07",
+ "time": "2026-12-03T16:17:05+00:00",
+ "code": "1b0b408",
  "base_code": "61b43e5",
  "platform": "windows",
  "notes": [
-  "Press Any Key のあと、題名がなめらかに上へ動く",
-  "題名の字を少し小さく"
+  "タイトルの右下の EN / JA を外した(言葉は Settings の中で変える)"
  ],
  "files": [
   {
@@ -39,10 +38,10 @@
   },
   {
    "path": "_update/patch.pck",
-   "size": 3614352,
-   "sha256": "d36f34db99beb0f00f7cbaeb9b3ab2f4a176008f12190a1e5202ebaa527490c8",
+   "size": 3613952,
+   "sha256": "d5b2f5996fe46fc562732871ca63a935af4ec084f03f3273b67847c84327ec70",
    "parts": [
-    "f/d36f34db99beb0f00f7cbaeb.0"
+    "f/d5b2f5996fe46fc562732871.0"
    ]
   }
  ],
