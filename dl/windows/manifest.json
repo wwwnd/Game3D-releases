@@ -1,15 +1,13 @@
 {
- "version": "0.1.16",
+ "version": "0.1.17",
  "date": "2026-12-04",
- "time": "2026-12-03T15:12:01+00:00",
- "code": "364ae4a",
+ "time": "2026-12-03T15:30:10+00:00",
+ "code": "6454c07",
  "base_code": "61b43e5",
  "platform": "windows",
  "notes": [
-  "題名を RELIQUIAE に(背景になじむ字・ざらつき・大きく)",
-  "題名が波紋とともに浮かび上がり、Press Any Key が出る",
-  "タイトルのメニューを枠のない字に(乗ると左右に細い線)",
-  "ロゴのあと、暗い画面からゆっくり Loading に(灰色の一瞬をなくした)"
+  "Press Any Key のあと、題名がなめらかに上へ動く",
+  "題名の字を少し小さく"
  ],
  "files": [
   {
@@ -41,10 +39,10 @@
   },
   {
    "path": "_update/patch.pck",
-   "size": 3614016,
-   "sha256": "56c3df5cf4352adbc7026335d237b4cb54657bc3041c2987677c41dca84933dc",
+   "size": 3614352,
+   "sha256": "d36f34db99beb0f00f7cbaeb9b3ab2f4a176008f12190a1e5202ebaa527490c8",
    "parts": [
-    "f/56c3df5cf4352adbc7026335.0"
+    "f/d36f34db99beb0f00f7cbaeb.0"
    ]
   }
  ],
