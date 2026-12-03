@@ -1,14 +1,13 @@
 {
- "version": "0.1.12",
+ "version": "0.1.13",
  "date": "2026-12-03",
- "time": "2026-12-03T12:59:39+00:00",
- "code": "bcb107a",
+ "time": "2026-12-03T13:24:30+00:00",
+ "code": "9db2225",
  "base_code": "61b43e5",
  "platform": "windows",
  "notes": [
-  "起動したときから、設定の「全画面」に合わせる(はじめは全画面)",
-  "Loading・タイトルの背景のうごめきをなめらかに(境目をなくした)",
-  "背景の絵を 3 枚に(赤い液体・人々の壁画・骨のダンジョン)"
+  "Loading・タイトルの背景を、透明なかたまりが動いて絵が屈折して見える形に(線の境目をなくした・心臓の音ごとに波紋)",
+  "コアラマテリアルのロゴを飛ばせなくした"
  ],
  "files": [
   {
@@ -23,10 +22,10 @@
   },
   {
    "path": "Game3D.pck",
-   "size": 10568312,
-   "sha256": "63501e64d769e9c2ad21af8dbefce1ee036e59fbace2f551cf703aa08f58f09f",
+   "size": 10569960,
+   "sha256": "034c001cce9b9e81714c951d9648838c153a9aba7d953ac9b375706800f959f3",
    "parts": [
-    "f/63501e64d769e9c2ad21af8d.0"
+    "f/034c001cce9b9e81714c951d.0"
    ]
   },
   {
@@ -40,17 +39,17 @@
   },
   {
    "path": "_update/patch.pck",
-   "size": 3602040,
-   "sha256": "7b1bfb190691dfa0db3e929f04ed38542265bfef0d507767403a031ac0d93ca0",
+   "size": 3603688,
+   "sha256": "bc8c7f20bebbf11cfe44c81de9b152b2fc4fa365fb8cc190a2f1e23ea5cf1747",
    "parts": [
-    "f/7b1bfb190691dfa0db3e929f.0"
+    "f/bc8c7f20bebbf11cfe44c81d.0"
    ]
   }
  ],
  "setup": {
   "file": "dl/windows/Game3D.zip",
-  "size": 48201037,
+  "size": 48201804,
   "exe": "e40a9f0b05f24f408034184e020bee5da4f3e2885c2e1a0297c62ffa12286d85",
-  "pck": "63501e64d769e9c2ad21af8dbefce1ee036e59fbace2f551cf703aa08f58f09f"
+  "pck": "034c001cce9b9e81714c951d9648838c153a9aba7d953ac9b375706800f959f3"
  }
 }
