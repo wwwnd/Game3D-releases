@@ -1,12 +1,13 @@
 {
- "version": "0.1.18",
+ "version": "0.1.19",
  "date": "2026-12-04",
- "time": "2026-12-03T16:17:05+00:00",
- "code": "1b0b408",
+ "time": "2026-12-03T18:38:07+00:00",
+ "code": "5b86c68",
  "base_code": "61b43e5",
  "platform": "windows",
  "notes": [
-  "タイトルの右下の EN / JA を外した(言葉は Settings の中で変える)"
+  "タイトルで ESC・Quit Game を押すと、終了/戻るが出る(まん中が暗く広がる幕)",
+  "タイトルの四隅の暗さをおさえた"
  ],
  "files": [
   {
@@ -38,10 +39,10 @@
   },
   {
    "path": "_update/patch.pck",
-   "size": 3613952,
-   "sha256": "d5b2f5996fe46fc562732871ca63a935af4ec084f03f3273b67847c84327ec70",
+   "size": 3617668,
+   "sha256": "bb5a80c23a4c8b30ea0f231ecb3a6fc9d40ae5b951a9f17fab3349335bd87249",
    "parts": [
-    "f/d5b2f5996fe46fc562732871.0"
+    "f/bb5a80c23a4c8b30ea0f231e.0"
    ]
   }
  ],
