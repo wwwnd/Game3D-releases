@@ -1,13 +1,14 @@
 {
- "version": "0.1.19",
+ "version": "0.1.20",
  "date": "2026-12-04",
- "time": "2026-12-03T18:38:07+00:00",
- "code": "5b86c68",
+ "time": "2026-12-03T19:10:33+00:00",
+ "code": "88d0963",
  "base_code": "61b43e5",
  "platform": "windows",
  "notes": [
-  "タイトルで ESC・Quit Game を押すと、終了/戻るが出る(まん中が暗く広がる幕)",
-  "タイトルの四隅の暗さをおさえた"
+  "Loading のはじめから環境音がフェードインで鳴る(前は鳴っていなかった)",
+  "Loading からタイトルへの切りかわりのカクつきを減らした",
+  "Press Any Key が出るときに題名が動かない"
  ],
  "files": [
   {
@@ -22,10 +23,10 @@
   },
   {
    "path": "Game3D.pck",
-   "size": 10572616,
-   "sha256": "dbbd715cdbe0395ca6a7c542aa709ce6b25f02472c2509b019fbfe05f7c04246",
+   "size": 10573800,
+   "sha256": "ba6bec61ee11a9108a3207c64d3295eaea3919a4643d3ccd880213eb40b0ae79",
    "parts": [
-    "f/dbbd715cdbe0395ca6a7c542.0"
+    "f/ba6bec61ee11a9108a3207c6.0"
    ]
   },
   {
@@ -39,17 +40,17 @@
   },
   {
    "path": "_update/patch.pck",
-   "size": 3617668,
-   "sha256": "bb5a80c23a4c8b30ea0f231ecb3a6fc9d40ae5b951a9f17fab3349335bd87249",
+   "size": 3623244,
+   "sha256": "4ea1a57df1f20aa1a28ffc6a33dbda691dbf3393d889001aca2dc3d0ba07861e",
    "parts": [
-    "f/bb5a80c23a4c8b30ea0f231e.0"
+    "f/4ea1a57df1f20aa1a28ffc6a.0"
    ]
   }
  ],
  "setup": {
   "file": "dl/windows/Game3D.zip",
-  "size": 48203127,
+  "size": 48204304,
   "exe": "e40a9f0b05f24f408034184e020bee5da4f3e2885c2e1a0297c62ffa12286d85",
-  "pck": "dbbd715cdbe0395ca6a7c542aa709ce6b25f02472c2509b019fbfe05f7c04246"
+  "pck": "ba6bec61ee11a9108a3207c64d3295eaea3919a4643d3ccd880213eb40b0ae79"
  }
 }
