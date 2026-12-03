@@ -1,12 +1,15 @@
 {
- "version": "0.1.15",
- "date": "2026-12-03",
- "time": "2026-12-03T14:34:12+00:00",
- "code": "05e30ac",
+ "version": "0.1.16",
+ "date": "2026-12-04",
+ "time": "2026-12-03T15:12:01+00:00",
+ "code": "364ae4a",
  "base_code": "61b43e5",
  "platform": "windows",
  "notes": [
-  "Loading のあと、タイトル画面がゆっくりフェードインする"
+  "題名を RELIQUIAE に(背景になじむ字・ざらつき・大きく)",
+  "題名が波紋とともに浮かび上がり、Press Any Key が出る",
+  "タイトルのメニューを枠のない字に(乗ると左右に細い線)",
+  "ロゴのあと、暗い画面からゆっくり Loading に(灰色の一瞬をなくした)"
  ],
  "files": [
   {
@@ -21,10 +24,10 @@
   },
   {
    "path": "Game3D.pck",
-   "size": 10571240,
-   "sha256": "3c6b7e9981d101723cab96449d1dc200aa66f3aefae74333f1524241ae43900c",
+   "size": 10572616,
+   "sha256": "dbbd715cdbe0395ca6a7c542aa709ce6b25f02472c2509b019fbfe05f7c04246",
    "parts": [
-    "f/3c6b7e9981d101723cab9644.0"
+    "f/dbbd715cdbe0395ca6a7c542.0"
    ]
   },
   {
@@ -38,17 +41,17 @@
   },
   {
    "path": "_update/patch.pck",
-   "size": 3605624,
-   "sha256": "2e34a6e381a53e4d0d6db58123b3c0ef1246103ae84ead10810c6895978cd818",
+   "size": 3614016,
+   "sha256": "56c3df5cf4352adbc7026335d237b4cb54657bc3041c2987677c41dca84933dc",
    "parts": [
-    "f/2e34a6e381a53e4d0d6db581.0"
+    "f/56c3df5cf4352adbc7026335.0"
    ]
   }
  ],
  "setup": {
   "file": "dl/windows/Game3D.zip",
-  "size": 48202404,
+  "size": 48203127,
   "exe": "e40a9f0b05f24f408034184e020bee5da4f3e2885c2e1a0297c62ffa12286d85",
-  "pck": "3c6b7e9981d101723cab96449d1dc200aa66f3aefae74333f1524241ae43900c"
+  "pck": "dbbd715cdbe0395ca6a7c542aa709ce6b25f02472c2509b019fbfe05f7c04246"
  }
 }
