@@ -1,14 +1,13 @@
 {
- "version": "0.1.9",
+ "version": "0.1.10",
  "date": "2026-12-03",
- "time": "2026-12-03T11:29:50+00:00",
- "code": "61b43e5",
+ "time": "2026-12-03T11:47:51+00:00",
+ "code": "657fa20",
  "base_code": "61b43e5",
  "platform": "windows",
  "notes": [
-  "起動:ロゴ → Loading 画面 → タイトル。Loading の中で更新を確かめ、閉じずに入れかわる",
-  "Loading の背景:禍々しい絵 4 枚がゆっくり動く+環境音(重低音・心臓の音・ねばついた液体・うっすらした声)",
-  "今回だけ 1 回起動し直し(約 80MB)。次からは閉じません"
+  "背景と環境音が、Loading からタイトル画面まで切れずに続く(ゲームに入ると消え、タイトルにもどるとまた出る)",
+  "今回も 1 回だけ起動し直し(入口の部品を直したため)"
  ],
  "files": [
   {
@@ -23,10 +22,10 @@
   },
   {
    "path": "Game3D.pck",
-   "size": 11325412,
-   "sha256": "9fe3f598f1fb85fa8b0c46455a72af15152aa92288866bcd9223e34b39b2d838",
+   "size": 11327232,
+   "sha256": "980642f7b5e1708d7488900a3acd240aaf3be94bdcc986223f6f16d1e9cfdfe9",
    "parts": [
-    "f/9fe3f598f1fb85fa8b0c4645.0"
+    "f/980642f7b5e1708d7488900a.0"
    ]
   },
   {
@@ -37,12 +36,20 @@
     "f/829af66dcdda2837b24ff38a.0",
     "f/829af66dcdda2837b24ff38a.1"
    ]
+  },
+  {
+   "path": "_update/patch.pck",
+   "size": 50212,
+   "sha256": "6f03af77d2cfdd725481eb97255e70b3ebd7f876a5376b7cb94ed8a8083e4df4",
+   "parts": [
+    "f/6f03af77d2cfdd725481eb97.0"
+   ]
   }
  ],
  "setup": {
   "file": "dl/windows/Game3D.zip",
-  "size": 48924159,
+  "size": 48925862,
   "exe": "e40a9f0b05f24f408034184e020bee5da4f3e2885c2e1a0297c62ffa12286d85",
-  "pck": "9fe3f598f1fb85fa8b0c46455a72af15152aa92288866bcd9223e34b39b2d838"
+  "pck": "980642f7b5e1708d7488900a3acd240aaf3be94bdcc986223f6f16d1e9cfdfe9"
  }
 }
