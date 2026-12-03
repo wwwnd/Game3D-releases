@@ -1,13 +1,14 @@
 {
- "version": "0.1.8",
+ "version": "0.1.9",
  "date": "2026-12-03",
- "time": "2026-12-02T23:16:40+00:00",
- "code": "03c384a",
- "base_code": "03c384a",
+ "time": "2026-12-03T11:29:50+00:00",
+ "code": "61b43e5",
+ "base_code": "61b43e5",
  "platform": "windows",
  "notes": [
-  "エイムなど 0.1.2〜0.1.5 の変更が入っていなかったのを直した(今回だけ全部とり直し・約 70MB)",
-  "右クリック長押しでエイム・タイトルを通る起動・はい/いいえ・文字のかすれなし・新しいフォント"
+  "起動:ロゴ → Loading 画面 → タイトル。Loading の中で更新を確かめ、閉じずに入れかわる",
+  "Loading の背景:禍々しい絵 4 枚がゆっくり動く+環境音(重低音・心臓の音・ねばついた液体・うっすらした声)",
+  "今回だけ 1 回起動し直し(約 80MB)。次からは閉じません"
  ],
  "files": [
   {
@@ -22,17 +23,26 @@
   },
   {
    "path": "Game3D.pck",
-   "size": 72306444,
-   "sha256": "2f9e12085f48f3c77b9c4d4a7b2b95bf0545b2b885e9fd5a9c7c9e9489805d79",
+   "size": 11325412,
+   "sha256": "9fe3f598f1fb85fa8b0c46455a72af15152aa92288866bcd9223e34b39b2d838",
    "parts": [
-    "f/2f9e12085f48f3c77b9c4d4a.0",
-    "f/2f9e12085f48f3c77b9c4d4a.1"
+    "f/9fe3f598f1fb85fa8b0c4645.0"
+   ]
+  },
+  {
+   "path": "_update/base.pck",
+   "size": 76914120,
+   "sha256": "829af66dcdda2837b24ff38adc931bcf29ccd4baced69dd1f7dc01d09555655e",
+   "parts": [
+    "f/829af66dcdda2837b24ff38a.0",
+    "f/829af66dcdda2837b24ff38a.1"
    ]
   }
  ],
  "setup": {
   "file": "dl/windows/Game3D.zip",
-  "size": 45310494,
-  "exe": "e40a9f0b05f24f408034184e020bee5da4f3e2885c2e1a0297c62ffa12286d85"
+  "size": 48924159,
+  "exe": "e40a9f0b05f24f408034184e020bee5da4f3e2885c2e1a0297c62ffa12286d85",
+  "pck": "9fe3f598f1fb85fa8b0c46455a72af15152aa92288866bcd9223e34b39b2d838"
  }
 }
