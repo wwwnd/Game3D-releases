@@ -1,13 +1,13 @@
 {
- "version": "0.1.13",
+ "version": "0.1.14",
  "date": "2026-12-03",
- "time": "2026-12-03T13:24:30+00:00",
- "code": "9db2225",
+ "time": "2026-12-03T14:25:19+00:00",
+ "code": "aa2c0e9",
  "base_code": "61b43e5",
  "platform": "windows",
  "notes": [
-  "Loading・タイトルの背景を、透明なかたまりが動いて絵が屈折して見える形に(線の境目をなくした・心臓の音ごとに波紋)",
-  "コアラマテリアルのロゴを飛ばせなくした"
+  "背景の波紋を細く・ゆっくり・ねっとりした液体の動きに(粘りで止まる)",
+  "背景の表面にざらつきのある質感"
  ],
  "files": [
   {
@@ -22,10 +22,10 @@
   },
   {
    "path": "Game3D.pck",
-   "size": 10569960,
-   "sha256": "034c001cce9b9e81714c951d9648838c153a9aba7d953ac9b375706800f959f3",
+   "size": 10571240,
+   "sha256": "3c6b7e9981d101723cab96449d1dc200aa66f3aefae74333f1524241ae43900c",
    "parts": [
-    "f/034c001cce9b9e81714c951d.0"
+    "f/3c6b7e9981d101723cab9644.0"
    ]
   },
   {
@@ -39,17 +39,17 @@
   },
   {
    "path": "_update/patch.pck",
-   "size": 3603688,
-   "sha256": "bc8c7f20bebbf11cfe44c81de9b152b2fc4fa365fb8cc190a2f1e23ea5cf1747",
+   "size": 3604968,
+   "sha256": "e4eae612feff1310510d50d0193c20652afd6fb5d2848123d0769f4c19ea1a3a",
    "parts": [
-    "f/bc8c7f20bebbf11cfe44c81d.0"
+    "f/e4eae612feff1310510d50d0.0"
    ]
   }
  ],
  "setup": {
   "file": "dl/windows/Game3D.zip",
-  "size": 48201804,
+  "size": 48202404,
   "exe": "e40a9f0b05f24f408034184e020bee5da4f3e2885c2e1a0297c62ffa12286d85",
-  "pck": "034c001cce9b9e81714c951d9648838c153a9aba7d953ac9b375706800f959f3"
+  "pck": "3c6b7e9981d101723cab96449d1dc200aa66f3aefae74333f1524241ae43900c"
  }
 }
